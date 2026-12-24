@@ -1,0 +1,9 @@
+{
+  "name": "kick-rocket",
+  "version": "1.0.0",
+  "description": "Haxball-style multiplayer soccer with lobby, bots and goal animations",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" },
+  "dependencies": { "ws": "^8.18.0" }
+}
